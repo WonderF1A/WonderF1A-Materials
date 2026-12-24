@@ -1,7 +1,7 @@
 {
  "name": "F1AOS2 资料库",
  "repo": "WonderF1A/WonderF1A-Materials",
- "updated": "2026-12-24 17:31:37",
+ "updated": "2026-12-24 21:58:27",
  "base": "https://raw.githubusercontent.com/WonderF1A/WonderF1A-Materials/main/",
  "categories": [
   {
@@ -2110,7 +2110,7 @@
     },
     {
      "name": "思想道德与法治",
-     "count": 11,
+     "count": 12,
      "files": [
       {
        "name": "2020年春季学期《算法设计与分析》期末试卷.pdf",
@@ -2135,6 +2135,12 @@
        "path": "law/思想道德与法治/2022年秋季学期《思想道德与法治》期末考试卷.pdf",
        "size": 276196,
        "ext": "pdf"
+      },
+      {
+       "name": "2025年思政(2).docx",
+       "path": "law/思想道德与法治/2025年思政(2).docx",
+       "size": 20543,
+       "ext": "docx"
       },
       {
        "name": "《思想道德与法治》2017-2018学年期末试卷.pdf",

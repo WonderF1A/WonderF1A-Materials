@@ -1,7 +1,7 @@
 {
  "name": "F1AOS2 资料库",
  "repo": "WonderF1A/WonderF1A-Materials",
- "updated": "2026-12-24 21:58:27",
+ "updated": "2026-12-26 21:22:26",
  "base": "https://raw.githubusercontent.com/WonderF1A/WonderF1A-Materials/main/",
  "categories": [
   {
@@ -616,7 +616,7 @@
    "courses": [
     {
      "name": "高等数学",
-     "count": 36,
+     "count": 37,
      "files": [
       {
        "name": "0c26088f5aa342e0fafc57d984000ee422ee0025.doc",
@@ -833,6 +833,12 @@
        "path": "math/高等数学/高等数学第 2 学期（三套样卷）.pdf",
        "size": 1215869,
        "ext": "pdf"
+      },
+      {
+       "name": "北方工业大学《高等数学》2022-2023学年第二学期期末考试.docx",
+       "path": "math/高等数学/北方工业大学《高等数学》2022-2023学年第二学期期末考试.docx",
+       "size": 94716,
+       "ext": "docx"
       }
      ]
     },
@@ -1354,7 +1360,7 @@
    "courses": [
     {
      "name": "电路分析",
-     "count": 9,
+     "count": 10,
      "files": [
       {
        "name": "1_期末复习.pdf",
@@ -1409,6 +1415,12 @@
        "path": "ee/电路分析/电路分析题库.pdf",
        "size": 2367864,
        "ext": "pdf"
+      },
+      {
+       "name": "2022年春季学期《电路分析》期末试卷.docx",
+       "path": "ee/电路分析/2022年春季学期《电路分析》期末试卷.docx",
+       "size": 164127,
+       "ext": "docx"
       }
      ]
     },
@@ -1936,6 +1948,18 @@
        "name": "西方经济学期末试卷及答案.pdf",
        "path": "econ/西方经济学/西方经济学期末试卷及答案.pdf",
        "size": 236447,
+       "ext": "pdf"
+      }
+     ]
+    },
+    {
+     "name": "微观经济学",
+     "count": 1,
+     "files": [
+      {
+       "name": "2018微观经济学.pdf",
+       "path": "econ/微观经济学/2018微观经济学.pdf",
+       "size": 565857,
        "ext": "pdf"
       }
      ]
@@ -2482,7 +2506,7 @@
     },
     {
      "name": "大学物理",
-     "count": 12,
+     "count": 13,
      "files": [
       {
        "name": "2020 年春季学期 《大学物理IV_1_VII_1_》期末试卷.pdf",
@@ -2555,6 +2579,12 @@
        "path": "lang/大学物理/大学物理I期中试卷25答案学生版.pdf",
        "size": 170361,
        "ext": "pdf"
+      },
+      {
+       "name": "2023 年春季学期 《大学物理IV1_》期末试卷.docx",
+       "path": "lang/大学物理/2023 年春季学期 《大学物理IV1_》期末试卷.docx",
+       "size": 7060281,
+       "ext": "docx"
       }
      ]
     },
